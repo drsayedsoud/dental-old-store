@@ -1,7 +1,7 @@
 // =====================================================
-// 🔧 Service Worker - مستعمل أولاد صقر PWA
+// 🔧 Service Worker - Dental Market PWA
 // =====================================================
-const CACHE_NAME = 'mostamel-awlad-sakr-v3';
+const CACHE_NAME = 'dental-market-v4';
 const STATIC_ASSETS = [
   '/',
   '/index.html',
